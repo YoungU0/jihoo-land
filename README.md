@@ -1,2 +1,1 @@
 # jihoo-land
-d
